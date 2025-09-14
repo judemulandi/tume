@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp"
+    android:orientation="vertical">
+
+    <EditText
+        android:id="@+id/service_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8sp"
+        android:hint="@string/enter_service"
+        android:inputType="text"
+        android:maxLines="1"
+        android:minHeight="48dp"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/purple_200"
+        android:textSize="12sp"
+        android:importantForAutofill="no" />
+
+    <EditText
+        android:id="@+id/service_price"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:hint="@string/enter_price"
+        android:inputType="number"
+        android:maxLines="1"
+        android:minHeight="48dp"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/purple_200"
+        android:textSize="12sp"
+        android:importantForAutofill="no" />
+
+    <Spinner
+        android:id="@+id/service_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/product_type"
+        android:spinnerMode="dropdown"
+        android:minHeight="48dp" />
+
+    <TextView
+        android:id="@+id/service_jobs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@android:drawable/editbox_background"
+        android:drawableRight="@android:drawable/arrow_down_float"
+        android:drawablePadding="16dp"
+        android:hint="@string/service_provider"
+        android:padding="12dp" />
+
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/service_active"
+        android:hint="@string/enable"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:checked="true"
+        />
+
+</LinearLayout>

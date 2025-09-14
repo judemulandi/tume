@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="5dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="8dp"
+    app:cardMaxElevation="10dp"
+    app:cardPreventCornerOverlap="true"
+    app:cardUseCompatPadding="true">
+
+    <!--
+        In the above cardview widget
+        cardelevation property will give elevation to your card view
+        card corner radius will provide radius to your card view
+        card background color will give background color to your card view
+        card max elevation will give the cardview maximum elevation
+        card prevent corner overlap will add padding to CardView on v20 and
+        before to prevent intersections between the Card content and rounded corners.
+        card use compact padding will add padding in API v21+ as well to have the same
+        measurements with previous versions.
+    -->
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <!--ImageVIew to display our Course Image-->
+
+
+        <!--Text View to display Course Name-->
+        <TextView
+            android:id="@+id/transaction_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:textColor="@color/black"
+            android:textAppearance="?android:attr/textAppearanceLarge"/>
+
+
+        <ImageButton
+            android:id="@+id/transaction_delete"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="-231dp"
+            android:layout_marginEnd="10dp"
+            android:layout_toEndOf="@+id/transaction_info"
+            android:background="?android:selectableItemBackground"
+            android:contentDescription="@string/delete"
+            android:src="@drawable/minus" />
+
+        <TextView
+            android:id="@+id/transaction_quantity"
+            android:layout_width="45dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="198dp"
+            android:layout_marginTop="10dp"
+            android:text="1"
+            android:textAlignment="center"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            android:background="@drawable/border"
+            />
+
+        <ImageButton
+            android:id="@+id/transaction_add"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="-131dp"
+            android:layout_marginEnd="10dp"
+            android:layout_toEndOf="@+id/transaction_info"
+            android:background="?android:selectableItemBackground"
+            android:contentDescription="@string/delete"
+            android:src="@android:drawable/ic_input_add" />
+
+        <ImageButton
+            android:id="@+id/transaction_button"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="-48dp"
+            android:layout_marginEnd="10dp"
+            android:layout_toEndOf="@+id/transaction_info"
+            android:background="?android:selectableItemBackground"
+            android:contentDescription="@string/delete"
+            android:src="@android:drawable/ic_delete" />
+
+        <TextView
+            android:id="@+id/transaction_price"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/transaction_info"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="10dp"
+            android:drawablePadding="2dp"
+            />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

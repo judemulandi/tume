@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Tume</string>
+    <string name="edit_message">Enter a message</string>
+    <string name="button_send">Send</string>
+    <string name="nav_open">Open</string>
+    <string name="nav_close">Close</string>
+    <string name="business_name">Karva</string>
+    <string name="business_type">Barber</string>
+    <string name="home">Home</string>
+    <string name="account">My Account</string>
+    <string name="service">Service</string>
+    <string name="add_service">Add Service</string>
+    <string name="enter_service">Enter Service</string>
+    <string name="enter_price">Enter Price</string>
+    <string name="enter_desc">Enter Description</string>
+    <string name="enter_job">Enter Job</string>
+    <string name="enable">Active</string>
+    <string name="action_settings">Settings</string>
+    <string name="add">Add</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="total_collection">0.00 Kshs</string>
+    <string name="total_service">0.00</string>
+    <string name="enter_first_name">Enter Firstname</string>
+    <string name="enter_last_name">Enter Last Name</string>
+    <string name="enter_mobile_no">Enter Mobile</string>
+    <string name="select_jobs">Select Job(s)</string>
+    <string name="enter_commission">Enter commission</string>
+    <string name="total">Total (Kshs):</string>
+    <string name="checkout">Checkout</string>
+    <string name="currency">Kshs</string>
+    <string name="selected">selected</string>
+    <string name="delete">delete</string>
+    <string name="pay">Pay</string>
+    <string name="tip">Tip</string>
+    <string name="enter_tip">Enter tip</string>
+    <string name="employees">Employees</string>
+    <string name="enter_pay">Payment amount</string>
+    <string name="confirm_pay">Pay ?</string>
+    <string name="receipt_header">TUME RECEIPT</string>
+    <string name="cash">Cash</string>
+    <string name="balance">Change</string>
+    <string name="email">Email</string>
+    <string name="commission">Commission</string>
+    <string name="thanks">Thank You</string>
+    <string name="done">Done</string>
+    <string name="done_desc">Are you done allocating commission?</string>
+    <string name="expand">Expand</string>
+    <string name="service_date">Service date</string>
+    <string name="Kshs0">Kshs0</string>
+    <string name="job">Jobs</string>
+    <string name="report">My Report</string>
+    <string name="date_from">Date From</string>
+    <string name="date_to">Date To</string>
+    <string name="title_activity_pin">PinActivity</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+    <string name="receipt">Receipt</string>
+    <string name="optional">Customer (Optional)</string>
+    <string name="action_device">Link Device</string>
+    <string name="e_mail">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="link">Link</string>
+    <string name="hyperlink">Don\'t have an account yet?<a href="https://tume.angazalabs.co.ke/">Sign Up</a></string>
+    <string name="service_provider">Role</string>
+    <string name="action_users">Users</string>
+    <string name="enter_username">Enter Username</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="select_role">"Select Role"</string>
+    <string name="product_type">Type of product</string>
+    <string-array name="roles">
+        <item>user</item>
+        <item>admin</item>
+    </string-array>
+    <string-array name="products">
+        <item>good</item>
+        <item>service</item>
+    </string-array>
+</resources>
